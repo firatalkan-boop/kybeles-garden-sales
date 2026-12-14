@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 2026-12-14 | Build the AI Sales Department per the Master Architecture & Implementation Directive, in phases; read-only review and plan first; no live operations until explicitly authorised | Fırat, directive in chat, 14 Dec 2026 | Status BUILT — NOT LIVE |
 | 2026-12-14 | HubSpot is the CRM | Fırat, 14 Dec 2026: "You will use HubSpot as CRM." | No file-based customer database; `crm/HUBSPOT.md` |
-| 2026-12-14 | The AI Sales Department owns all sales tasks from now on | Fırat, 14 Dec 2026: "You will do all from now on. All the sales tasks are your responsibility." | Sales items taken over from the assistant's open-tasks into `tasks/SALES_TASKS.md`; daily run scheduled. HubSpot stays read-only, and each external send still needs Fırat's OK on the exact text, until he says otherwise |
+| 2026-12-14 | The AI Sales Department owns all sales tasks from now on | Fırat, 14 Dec 2026: "You will do all from now on. All the sales tasks are your responsibility." | Sales items taken over from the assistant's open-tasks into `tasks/SALES_TASKS.md`; weekday 08:45 daily run requested (scheduled task needs Fırat's allow). HubSpot stays read-only, and each external send still needs Fırat's OK on the exact text, until he says otherwise |
 | 2026-12-14 | Private repo `firatalkan-boop/kybeles-garden-sales` created and Claude GitHub App given access | Fırat, 14 Dec 2026: "I created the repo, push it now" / "I gave the Claude app access, push it now" | Source of truth = this repo; `git pull` before work, push after |
 
 ## Defaults applied until Fırat decides (recorded so they can be reversed)

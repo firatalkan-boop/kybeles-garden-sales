@@ -1,0 +1,53 @@
+# Sales tasks — single list (owner: AI Sales Department)
+
+Fırat, 14 Dec 2026: "You will do all from now on. All the sales tasks are your responsibility."
+Taken over on 14 Dec 2026 from the assistant's `tasks/open-tasks.md` (sales items only). People's names stay in HubSpot.
+Dates below are meetings, or reminders Fırat set. None of them is a deadline for anyone.
+Kept daily: every sales run reads, updates and closes items here. A closed item gets one line under "Closed", with evidence.
+
+## Meetings
+| Date | Company | HubSpot deal | Prep / goal | After the meeting |
+|---|---|---|---|---|
+| Tue 15 Dec 13:00 | Çancı Fidancılık (blueberry nursery) | 552317856973 | `reports/daily/2026-12-15_meeting-prep.md` | Note + task; corrections → Algaenizer team; sample (promised at Growtech) |
+| Tue 15 Dec 14:30 | ProvenAgro (agri consultant + raw-material seller) | 552293986539 | same file | Note + task; sample/quote only on Fırat's OK |
+| Tue 15 Dec 16:00 | Turon Kimyo Trading (distributor in Uzbekistan) | 552317856970 | same file | Note + task; distributor terms only on Fırat's OK |
+| Thu 17 Dec 15:00 | QUEEN Bioproduction (cosmetics; Gamze joins) | — | TDS + prices went out 14 Dec | Gamze owns the cosmetics side (hold) |
+| Thu 17 Dec 17:00 | External call (person in calendar) | — | UNKNOWN: needs topic from Fırat | |
+| 5 Jan 2027 | Eti Gıda (oat lead, 50,000 da) | HubSpot call task | No price or terms needed for now (Fırat, 14 Dec) | |
+
+## Waiting on Fırat (his call or decision)
+- Chickpea grower, Sivas (deal 496511726816, task 549357335787): Fırat calls first. Then a HubSpot note and a task update. Offer only if he wants one (Nov prices, recheck).
+- Growtech big leads: Fırat calls each one himself (potato 1,000 da, orange 1,000 da, maize 500 da, apple 470 da, strawberry 50 feddan, Egypt). After each call: note + task. Fair-meeting notes from Mehmet Can / Polen are still open.
+- Growtech: discuss ALL leads with Fırat (`kybeles-garden-assistant/email/proposals/2026-12-12_growtech-full-check.md`). No reminder messages.
+- Anadolu Etap: pilot plan; HubSpot deal yes/no (Fırat). Slots held: Wed 16 Dec 14:30 / Thu 17 Dec 15:45.
+- Gübretaş (meeting 11 Dec, deal 100095855813): outcome note waits for Fırat's summary.
+- Hydro Kimya (meeting 11 Dec): outcome of the 7 Dec counter-redline (Fırat to tell). Never share Hydro's company list.
+- 15 follow-up drafts on hold (`kybeles-garden-assistant/email/proposals/2026-12-06_followups.md`).
+- Nov–Dec unanswered commercial threads to decide: Dr Aronia, EcoBio, Aksa, Proteinocean, and others.
+- Price lists: one valid list per vertical for 2027 quotes (cosmetics list prices are inconsistent).
+- HubSpot: funnel stages A or B (SAL-HS-01), currency convention, ~77 overdue tasks.
+
+## To do (Sales)
+- İGSAŞ (deal 418548529348): draft the reply (FR vs MY, 1 kg sample, CoA/TDS/MSDS, field data). Draft goes to Fırat first.
+- Anadolu Naturel: follow up (programme sent by WhatsApp 12 Dec). WhatsApp draft goes to Fırat first.
+- Qfarmii (deal 499544983742): v8 programmes sent 14 Dec. Check for a reply at the 21 Dec reminder.
+- Kiosk follow-ups sent 14 Dec (2 contacts): check at the 21 Dec reminder.
+- Wed 16 Dec follow-ups: Agrigo, Biosas, Çalışkan, ENFAŞ, plus two individual growers.
+- HubSpot check tasks 14–15 Dec (kiosk-report calls, Farm Agro Group, NFC/Nabat, Sedef, ADM, TSG (sanctions check first), Agrology, Premium Trade, Yücel Eko, Hektaş, Rekor Gübre, BioAnatolia, Hobiplaza, Eco Urozhai, GÜİD): review each one and propose the next step.
+- Waiting on them: Cantek · Vital Tarım (follow closely) · Topraq · Makfert · Ag5 (call date) · REACH24H · Çalışkan · Agropusula · Saudi lead Nihayat Al-Hulul.
+- Duplicate Mastergrow company records in HubSpot (merging duplicate companies is allowed): propose the merge.
+- LinkedIn Monday screen 14 Dec: 2 fresh A-leads + 2 B-leads. Qualify them from the Restricted Drive file.
+
+## Samples (promised, not sent; internal mail on hold: Fırat 12 Dec "Wait")
+- HSK: ready to ship by FedEx; overdue since 10 Dec.
+- Desert Group (Dubai): waiting for label rules + address.
+- Sedef, Adamar: no address yet.
+- Eco Urozhai: sample only if they ask.
+
+## Cosmetics (Gamze owns; HubSpot hold; Sales supports only)
+- QUEEN Bioproduction call 17 Dec · Pardo 1927 (forwarded to Gamze 14 Dec) · in-cosmetics call to rebook (21 or 23 Dec, await reply).
+- Melt&Marble distributors E&V (TR) / Cornelius (UK) as a channel: raise in the Seppic talk.
+- Cosmetics documents owed: one price list + MOQ, PDRN SDS/INCI fix, CoAs (Evvahe CoA owed since 2 Sep).
+
+## Closed
+(none yet)

@@ -1,7 +1,8 @@
 # CLAUDE.md — Kybele's Garden AI Sales Department
 
 ```
-status: BUILT — NOT LIVE (live sales operations need Fırat's explicit authorisation)
+status: OPERATING since 14 Dec 2026: owns all sales tasks (Fırat: "You will do all from now on. All the sales tasks are your
+        responsibility."). HubSpot write scope and external-action rules are UNCHANGED (rules 2–3) until Fırat sets them.
 rules_version: 1.0
 created: 2026-12-14
 crm: HubSpot (founder decision, Fırat, 14 Dec 2026: "You will use HubSpot as CRM.")

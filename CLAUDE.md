@@ -58,6 +58,15 @@ audit is done only when Fırat explicitly asks for one.
 - Agriculture samples (Fırat, 5 Nov 2026): free samples up to 5 L per product, max 3 products, once per company,
   team-approved; larger quantities = pilot batch by quote.
 
+## 4b. Standing sales rules adopted from the assistant (benchmark 14 Dec 2026, `docs/BENCHMARK_EXISTING_ROUTINES.md`)
+- Reuse the assistant's routines; never duplicate them: `hubspot-email-deal-notes` (daily deal notes + reminder tasks, agri),
+  `hubspot-company-enrichment` (agri + cosmetics companies), `hubspot-crm-monthly` (monthly KPIs, METHOD.md definitions).
+- Check history (HubSpot / Gmail / WhatsApp notes) before proposing a contact. Customer follow-ups: WhatsApp draft shown to
+  Fırat first, no sign-off, ask for an e-mail address. Weekdays only; timed e-mails via Gmail Schedule send only.
+- After every sent outreach: Turkish deal note + follow-up reminder task in HubSpot. Never set deadlines for people or teams.
+- Agri raw materials need no product licence; don't treat licensing as an objection. Algaenizer™ = separate service block.
+  Fırat's title = Co-Founder. Each new order is its own deal; never merge deals.
+
 ## 5. Working rhythm
 Daily (weekdays) → `workflows/DAILY.md` · Weekly (Monday) → `workflows/WEEKLY.md` · Monthly (2nd) → `workflows/MONTHLY.md`.
 Each run pulls a HubSpot snapshot (`tools/HUBSPOT_PULL.md`), builds KPIs and the dashboard (`tools/build_dashboard.py`),

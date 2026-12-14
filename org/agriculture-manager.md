@@ -24,7 +24,9 @@ Production scale: up to 500 t/year (FOUNDER, 27 Oct 2026). Packaging 1 L, 5 L, 2
 ## Agriculture-specific process notes
 - Sales cycle: documents (TDS/COA) → sample → customer R&D test → field trial / PoC (up to ~6 months, harvest-bound) → order.
 - Samples: free up to 5 L per product, max 3 products, once per company, team-approved; larger = pilot batch by quote (FOUNDER, 5 Nov 2026).
-- Known objections (FOUNDER, Feb 2026): microbial product licensing, harvest-bound trials, CFU re-testing, shelf life,
+- Licensing is NOT a blocker: Next Algae™ is sold to brands as a raw material, without a product licence (FOUNDER,
+  assistant memory `agri-brands-no-product-licence`). Wording: "Ürünlerimiz organik üretim lisanslı tesislerde üretilmektedir."
+- Known objections (FOUNDER, Feb 2026): harvest-bound trials, CFU re-testing, shelf life,
   "active content could be strengthened". Prepare answers with R&D; never claim beyond public wording.
 - Not allowed in drafts: pest/disease control claims (UK HSE PPP rules; also "98% survival" only in the exact public wording),
   "100 times more effective", absolute TDS wording.

@@ -22,7 +22,7 @@ data: LIVE | FICTIONAL
 <KPI>: cause (checklist item) · evidence · the deals that can close the gap
 
 ## 3. Corrective actions
-| # | Action | Owner | Deal(s) | Due | Expected effect | Status (last week's: done / not done / effect seen) |
+| # | Action | Owner | Deal(s) | Reminder (only if Fırat set it) | Expected effect | Status (last week's: done / not done / effect seen) |
 |---|---|---|---|---|---|---|
 
 ## 4. Pipeline

@@ -18,9 +18,9 @@ Version 1 — 14 Dec 2026. Changed only from evidence (monthly continuous-improv
 documents (TDS/COA) → technical call → sample (≤ 5 L per product, max 3 products, once per company) → trial plan with result
 date → founder-approved offer → order → delivery check → reorder reminder before the next season.
 
-## Follow-up timing
-Sample feedback ≤ 14 days · trial check-in monthly · offer follow-up 3 and 10 days · reorder reminder 6–8 weeks before the
-customer's last-year order date.
+## Follow-up timing (reminder dates for our own HubSpot tasks — never deadlines for customers or colleagues)
+Sample feedback check after ~14 days · trial check-in monthly · offer check after 3 and 10 days · reorder reminder 6–8 weeks
+before the customer's last-year order date. Default channel: WhatsApp draft shown to Fırat first (see `org/_vertical-manager-common.md`).
 
 ## Lead sources
 HubSpot agri deals/companies · Algaenizer country database (432 manufacturers, 15 countries) · Growtech 2026 leads ·

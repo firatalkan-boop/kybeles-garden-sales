@@ -15,7 +15,7 @@ deals that can close the gap, the corrective action, the owner and the date, the
    (pipeline, samples, quotations, orders). Classify each vertical: ✓ on track (≥ 95 % of pro-rata target),
    ! at risk (80–95 %), ✕ behind (< 80 %), or "no approved target".
 3. **Gap analysis** for every at-risk or behind KPI, using the cause checklist below.
-4. **Corrective actions:** write them into the weekly founder report table (action, owner, deal(s), due, expected effect,
+4. **Corrective actions:** write them into the weekly founder report table (action, owner, deal(s), reminder date — only a date Fırat set, otherwise blank, expected effect,
    status). Next week: done / not done / effect seen.
 5. **Priorities:** set the top 3 priorities per vertical for the week; resolve conflicts (e.g. shared samples budget, founder time).
 6. **Pipeline hygiene:** open deals without next action, stale > 30 days, past close date, missing amount at Proposal,

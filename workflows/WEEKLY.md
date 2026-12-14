@@ -15,7 +15,7 @@ roles: three managers, then Sales Director
 3. **Sales Director** consolidates `reports/templates/weekly_founder.md` → `reports/weekly/YYYY-Www_founder.md`:
    - target vs actual per vertical (approved targets only), with ✓ / ! / ✕;
    - gap analysis for every ! and ✕ (cause checklist in `org/sales-director.md`);
-   - corrective-action table: last week's actions (done? effect?) and this week's (owner, deal, due, expected effect);
+   - corrective-action table: last week's actions (done? effect?) and this week's (owner, deal, reminder date if Fırat set one, expected effect);
    - top 3 priorities per vertical; pending approvals oldest first; decisions needed from Fırat.
 4. **Deliver** to Fırat: one-pager PNG + Briefs Google Doc + Yapay Bey queue block (assistant `routines/CLOUD_RULES.md` §2–3;
    one-pager style = `kybeles-garden-assistant/tools/onepager_template.html`, unchanged).

@@ -44,7 +44,7 @@ Best-converting segments / products / markets / lead sources · why quotations w
 what changed in the playbooks this month
 
 ## 10. Next month's action plan
-| # | Action | Owner | Due | KPI it moves |
+| # | Action | Owner | Reminder (only if Fırat set it) | KPI it moves |
 |---|---|---|---|---|
 
 ## Data quality

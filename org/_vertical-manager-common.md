@@ -27,6 +27,19 @@ decisions, priorities for next week.
 - Next action, owner, date.
 
 ## Outreach drafts
+House rules (adopted from the assistant's standing rules; details in `docs/BENCHMARK_EXISTING_ROUTINES.md`):
+- **Check history first** (HubSpot, Gmail, WhatsApp notes in HubSpot) before proposing any contact; skip companies already in
+  contact with Fırat or the team.
+- **Customer follow-ups default to WhatsApp**, draft shown to Fırat first; e-mail only when he names it. WhatsApp texts:
+  no sign-off, short, open with a positive thank-you (no apology), and ask for an e-mail address "for professional operation".
+- **Algaenizer™ is a separate service block** in the message (a new service, open to a limited number of partners), then
+  linked to Next Algae™. Partner proposals: 2–3 priorities, always including Algaenizer™.
+- Fırat's title is **Co-Founder**. Never write "tanışmak". Competitors are met at fairs, not e-mailed.
+- Outreach goes out on **weekdays only**; timed e-mails only via Gmail "Schedule send". Drafts are discussed before scheduling.
+- After every sent outreach: a **Turkish note on the HubSpot deal plus a follow-up task** (owner Fırat; the task date is a
+  plain reminder). Until SAL-HS-01 the assistant's routines write these; Sales only lists them.
+- Never set deadlines for people or teams unless Fırat gave them.
+
 Managers may draft emails, proposals and quotation texts **for review only**. Every draft goes into
 `approvals/queue.csv` before anything is sent. Drafts never contain invented prices, volumes, claims or trial results;
 only claims allowed by the marketing department's product file (`kybeles-garden-marketing/company/products.md`,

@@ -10,6 +10,9 @@ Read `CLAUDE.md`, then `docs/DECISIONS.md`, then the role files. `git pull` firs
 
 1. **Snapshot** — pull HubSpot read-only per `tools/HUBSPOT_PULL.md` (open deals + deals closed this year + open tasks).
    Save `data/snapshots/YYYY-MM-DD.json`. If the reconciliation check fails, say so at the top of today's file.
+1b. **Reuse, don't redo** — read what the assistant already did since the last run: newest `kybeles-garden-assistant/hubspot/log/YYYY-MM-DD.md`
+   (deal notes + reminder tasks from `hubspot-email-deal-notes`, 17:00) and the sales items in `tasks/open-tasks.md`.
+   Do not re-note the same threads or re-propose actions already listed there; refer to them.
 2. **KPIs** — `python3 tools/kpi.py --snapshot data/snapshots/YYYY-MM-DD.json --json data/snapshots/YYYY-MM-DD_kpi.json`.
 3. **Per vertical** (role: each manager, in turn):
    - Overdue follow-ups (tasks past due, next action past date, close date passed) — oldest first.

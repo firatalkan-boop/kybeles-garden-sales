@@ -58,5 +58,4 @@ points where your approval is required (outreach, quotation, discount, accepting
 2. **SAL-TGT-001** — target method and FX convention; then the Director drafts 2027 targets for approval.
 3. **Cosmetics** — keep the AI role as support for Gamze with the HubSpot hold, or lift the hold.
 4. **Food** — confirm market-development mode until product release.
-5. **Repository** — allow the private GitHub repo `firatalkan-boop/kybeles-garden-sales` so the work persists and routines can run.
-6. **SAL-LIVE-01** — when ready: authorise live operations (schedule daily/weekly/monthly runs; HubSpot writes for agri and food).
+5. **SAL-LIVE-01** — when ready: authorise live operations (schedule daily/weekly/monthly runs; HubSpot writes for agri and food).

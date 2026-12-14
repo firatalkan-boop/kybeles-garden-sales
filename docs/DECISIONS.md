@@ -4,6 +4,7 @@
 |---|---|---|---|
 | 2026-12-14 | Build the AI Sales Department per the Master Architecture & Implementation Directive, in phases; read-only review and plan first; no live operations until explicitly authorised | Fırat, directive in chat, 14 Dec 2026 | Status BUILT — NOT LIVE |
 | 2026-12-14 | HubSpot is the CRM | Fırat, 14 Dec 2026: "You will use HubSpot as CRM." | No file-based customer database; `crm/HUBSPOT.md` |
+| 2026-12-14 | Private repo `firatalkan-boop/kybeles-garden-sales` created and Claude GitHub App given access | Fırat, 14 Dec 2026: "I created the repo, push it now" / "I gave the Claude app access, push it now" | Source of truth = this repo; `git pull` before work, push after |
 
 ## Defaults applied until Fırat decides (recorded so they can be reversed)
 | Topic | Default used | Where | Decision needed |
@@ -12,4 +13,3 @@
 | Food | Market-development mode, no revenue target | `org/food-manager.md` | Confirm, and give the expected product release date |
 | HubSpot stages | Canonical stages aligned with Option A of the December CRM report; HubSpot unchanged | `process/stage_map.csv`, SAL-HS-01 | Approve Option A / B or keep current stages |
 | Targets | No approved targets; 2026 plan carried as UNCONFIRMED | `targets/targets.csv`, SAL-TGT-001 | Approve the method + FX convention; supply invoice export |
-| Repo | Local folder `kybeles-garden-sales`, to be pushed to a private GitHub repo of the same name | — | Create / allow the repo |

@@ -1,0 +1,9 @@
+id,vertical,period,kpi,target,unit,status,set_by,set_date,note
+FT-1,agriculture,2027,revenue_usd,300000,USD,APPROVED,FICTIONAL founder,2027-01-02,FICTIONAL
+FT-2,agriculture,2027-Q1,revenue_usd,35000,USD,APPROVED,FICTIONAL founder,2027-01-02,FICTIONAL
+FT-3,agriculture,2027-03,samples,4,deals,APPROVED,FICTIONAL founder,2027-01-02,FICTIONAL
+FT-4,cosmetics,2027,revenue_usd,80000,USD,APPROVED,FICTIONAL founder,2027-01-02,FICTIONAL
+FT-5,cosmetics,2027-Q1,new_customers,1,customers,APPROVED,FICTIONAL founder,2027-01-02,FICTIONAL
+FT-6,total,2027,revenue_usd,200000,USD,APPROVED,FICTIONAL founder,2027-01-02,FICTIONAL
+FT-7,agriculture,2027-03,quotations,3,deals,PROPOSED,,,FICTIONAL draft — not approved
+FT-8,agriculture,2026,revenue_usd,999,USD,APPROVED,FICTIONAL founder,2026-01-02,FICTIONAL — outside current period; must be ignored

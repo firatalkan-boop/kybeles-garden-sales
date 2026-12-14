@@ -1,0 +1,4 @@
+id,created,vertical,type,summary,artifact,requested_by,status,decided_by,decided_date,founder_message
+SAL-Q-901,2027-03-01,agriculture,quotation,"FICTIONAL: offer to Fictional Agri Producer A",tests/fictional/journey.md,agriculture_manager,EXECUTED,FICTIONAL founder,2027-03-01,"FICTIONAL: APPROVE SAL-Q-901"
+SAL-E-902,2027-03-01,agriculture,email,"FICTIONAL: sample follow-up email to Fictional Distributor C",tests/fictional/journey.md,agriculture_manager,PENDING,,,
+SAL-Q-903,2027-03-14,cosmetics,quotation,"FICTIONAL: price for Fictional Contract Manufacturer I",tests/fictional/journey.md,cosmetics_manager,PENDING,,,

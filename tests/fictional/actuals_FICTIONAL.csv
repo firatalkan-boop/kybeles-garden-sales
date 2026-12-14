@@ -1,0 +1,6 @@
+invoice_date,invoice_ref,customer,vertical,amount,currency,amount_usd,fx_source,product
+2026-06-10,FICT-001,Fictional Agri Producer A,agriculture,20000,USD,20000,fictional,AlgaTrio
+2027-01-28,FICT-002,Fictional Grower E,agriculture,8000,USD,8000,fictional,ReGreen
+2027-02-25,FICT-003,Fictional Agri Producer A,agriculture,18000,USD,18000,fictional,AlgaTrio
+2027-03-08,FICT-004,Fictional Skin Care Brand J,cosmetics,5000,USD,5000,fictional,Algaenium Azure
+2027-03-10,FICT-005,Fictional Grower E,agriculture,4000,USD,4000,fictional,ReGreen

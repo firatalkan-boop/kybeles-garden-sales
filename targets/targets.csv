@@ -1,0 +1,5 @@
+id,vertical,period,kpi,target,unit,status,set_by,set_date,note
+T-2026-TOTAL,total,2026,revenue_usd,500000,USD,UNCONFIRMED,founders,2026-02,"Founders' 2026 plan as stated Feb 2026 (marketing company/goals.md v3, S6). Confirm or replace; ends 2026-12-31"
+T-2026-AGRI,agriculture,2026,revenue_usd,400000,USD,UNCONFIRMED,founders,2026-02,"Feb 2026 plan: 75-100 t; half recurring, half ~50 new customers at ~1 t. Confirm or replace"
+T-2026-COSM,cosmetics,2026,revenue_usd,100000,USD,UNCONFIRMED,founders,2026-02,"Feb 2026 plan: 1-2 t, 5 customers. Confirm or replace"
+T-2026-COSM-C,cosmetics,2026,new_customers,5,customers,UNCONFIRMED,founders,2026-02,"Feb 2026 plan"

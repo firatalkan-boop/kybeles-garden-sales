@@ -1,0 +1,4 @@
+id,created,vertical,type,summary,artifact,requested_by,status,decided_by,decided_date,founder_message
+SAL-HS-01,2026-12-14,all,hubspot_config,"Apply HubSpot configuration: Option A stage labels, 10 deal properties, vertical views, one-off open-deal clean-up (crm/HUBSPOT.md §3)",crm/HUBSPOT.md,sales_director,PENDING,,,
+SAL-TGT-001,2026-12-14,all,targets,"Approve the target-setting method (targets/TARGET_FRAMEWORK.md §3) and FX convention (§4) so the Director can draft 2027 targets",targets/TARGET_FRAMEWORK.md,sales_director,PENDING,,,
+SAL-LIVE-01,2026-12-14,all,go_live,"Authorise live sales operations (daily/weekly/monthly routines, HubSpot writes in agri/food) after the founder review",docs/FOUNDER_REVIEW.md,sales_director,PENDING,,,

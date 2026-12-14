@@ -1,0 +1,7 @@
+# Live HubSpot snapshots hold company and deal names: never commit
+data/snapshots/*
+!data/snapshots/.gitkeep
+# Live dashboard is rebuilt from snapshots; only the fictional one is committed
+dashboard/index.html
+__pycache__/
+*.pyc

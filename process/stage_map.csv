@@ -1,0 +1,8 @@
+hubspot_stage_id,hubspot_label_today,canonical_stage,probability,label_if_option_a_adopted
+appointmentscheduled,Appointment Scheduled,lead_qualified,0.05,Lead – qualified
+qualifiedtobuy,Qualified To Buy,discovery,0.10,Discovery / technical call
+presentationscheduled,Presentation Scheduled,sample_sent,0.20,Sample sent
+decisionmakerboughtin,Decision Maker Bought-In,trial,0.35,Trial / PoC running
+contractsent,Contract Sent,proposal,0.60,Proposal / paid pilot offered
+closedwon,Closed Won,won,1.00,Closed Won – first order (or paid pilot)
+closedlost,Closed Lost,lost,0.00,Closed Lost

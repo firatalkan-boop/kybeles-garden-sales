@@ -8,7 +8,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 ## Meetings
 | Date | Company | HubSpot deal | Prep / goal | After the meeting |
 |---|---|---|---|---|
-| Tue 15 Dec 13:00 | Çancı Fidancılık (blueberry nursery) | 552317856973 | `reports/daily/2026-12-15_meeting-prep.md` | Note + task; corrections → Algaenizer team; sample (promised at Growtech) |
+| Thu 17 Dec 11:00 (moved from Tue 15 Dec 13:00; customer not yet accepted) | Çancı Fidancılık (blueberry nursery) | 552317856973 | `reports/daily/2026-12-15_meeting-prep.md` | Note + task; corrections → Algaenizer team; sample (promised at Growtech) |
 | Tue 15 Dec 14:30 | ProvenAgro (agri consultant + raw-material seller) | 552293986539 | same file | Note + task; sample/quote only on Fırat's OK |
 | Tue 15 Dec 16:00 | Turon Kimyo Trading (distributor in Uzbekistan) | 552317856970 | same file | Note + task; distributor terms only on Fırat's OK |
 | Thu 17 Dec 15:00 | QUEEN Bioproduction (Denmark; beneficial insects) — AGRI, WhatsApp call; a QUEEN colleague joins | — | Combining QUEEN's beneficials with Next Algae™ in one biological programme for greenhouse and ornamental growers. TDS + prices sent 14 Dec | Note + task |
@@ -20,7 +20,13 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Growtech big leads: Fırat calls each one himself (potato 1,000 da, orange 1,000 da, maize 500 da, apple 470 da, strawberry 50 feddan, Egypt). After each call: note + task. Fair-meeting notes from Mehmet Can / Polen are still open.
 - Growtech: discuss ALL leads with Fırat (`kybeles-garden-assistant/email/proposals/2026-12-12_growtech-full-check.md`). No reminder messages.
 - Anadolu Etap: pilot plan; HubSpot deal yes/no (Fırat). Slots held: Wed 16 Dec 14:30 / Thu 17 Dec 15:45.
-- Gübretaş (meeting 11 Dec, deal 100095855813): outcome note waits for Fırat's summary.
+- Gübretaş (deal 100095855813): OUTCOME (FOUNDER, 15 Dec): at the 11 Dec meeting and again today, Halil Özsüer asked for new samples
+  of all three products (NodEx™, AlgaTrio™, ReGreen™). Algaenizer™ was demonstrated; he liked it and asked for access again on 15 Dec.
+  Gübretaş will evaluate a collaboration on Algaenizer™. Usage data (Algaenizer session, 15 Dec): 11 Dec = team-edition demo
+  (3 programmes: olive 5 da, sunflower 30 + 10 da); 15 Dec guest page (very likely Gübretaş) = 2 programmes in ~5 min (olive 10 da
+  Edremit, wheat 15 da Ereğli/Konya), only the farmer wizard, no errors, no sample/quote request. Known weak spots in these report
+  types (don't raise unprompted): wheat+seaweed break-even ₺0, olive post-harvest timing, wheat pack sizes. Guest page closed 15 Dec.
+  Fırat 15 Dec: "No need" to the drafted HubSpot note/tasks and the internal sample mail → none written or sent.
 - Hydro Kimya (meeting 11 Dec): outcome of the 7 Dec counter-redline (Fırat to tell). Never share Hydro's company list.
 - 15 follow-up drafts on hold (`kybeles-garden-assistant/email/proposals/2026-12-06_followups.md`).
 - Nov–Dec unanswered commercial threads to decide: Dr Aronia, EcoBio, Aksa, Proteinocean, and others.
@@ -33,6 +39,9 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
   the internal product decisions from 20 Nov must be ready: dose (0.25 vs 0.33 L/da), Ascophyllum version, product name, price,
   packaging. Data issue: the deal's close date is 31 Dec 2025 (passed) and its amount (462,780, currency not checked) dates from
   the Dec 2025 chlorella quote. Fırat to say if these should change. HubSpot note 560804963573 + reminder task 560804963575 (29 Dec) added by Sales 15 Dec.
+- Belgium Fert (India; HubSpot company 480814315722): inbound web form 14 Dec (import/distribution, private label, partnership).
+  Not verified (no website found, Gmail address). Qualifying reply sent 15 Dec (no documents, no prices; Fırat's OK). Check for a reply
+  at HubSpot task 560806171896 (Mon 22 Dec). If they qualify: TDS + online meeting; prices only on Fırat's OK.
 - İGSAŞ (deal 418548529348): draft the reply (FR vs MY, 1 kg sample, CoA/TDS/MSDS, field data). Draft goes to Fırat first.
 - Anadolu Naturel: follow up (programme sent by WhatsApp 12 Dec). WhatsApp draft goes to Fırat first.
 - Qfarmii (deal 499544983742): v8 programmes sent 14 Dec. Check for a reply at the 21 Dec reminder.

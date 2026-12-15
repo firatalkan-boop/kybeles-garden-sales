@@ -5,6 +5,7 @@
 | 2026-12-14 | Build the AI Sales Department per the Master Architecture & Implementation Directive, in phases; read-only review and plan first; no live operations until explicitly authorised | Fırat, directive in chat, 14 Dec 2026 | Status BUILT — NOT LIVE |
 | 2026-12-14 | HubSpot is the CRM | Fırat, 14 Dec 2026: "You will use HubSpot as CRM." | No file-based customer database; `crm/HUBSPOT.md` |
 | 2026-12-14 | The AI Sales Department owns all sales tasks from now on | Fırat, 14 Dec 2026: "You will do all from now on. All the sales tasks are your responsibility." | Sales items taken over from the assistant's open-tasks into `tasks/SALES_TASKS.md`; weekday 08:45 TR daily run scheduled (scheduled task trig_014PXvyif7odfwkk3Jo24DVS, fires into the AI Sales Department session). HubSpot stays read-only, and each external send still needs Fırat's OK on the exact text, until he says otherwise |
+| 2026-12-15 | Sales writes its own HubSpot notes/tasks (not Yapay Bey); work moves to a local session | Fırat, 15 Dec 2026: "No. You will do all of them. So, we will work local from now on." | CLAUDE.md rule 2 updated; local set-up pending (laptop folder not offered to cloud sessions) |
 | 2026-12-14 | Private repo `firatalkan-boop/kybeles-garden-sales` created and Claude GitHub App given access | Fırat, 14 Dec 2026: "I created the repo, push it now" / "I gave the Claude app access, push it now" | Source of truth = this repo; `git pull` before work, push after |
 
 ## Defaults applied until Fırat decides (recorded so they can be reversed)

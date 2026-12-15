@@ -31,8 +31,9 @@ audit is done only when Fırat explicitly asks for one.
 1. **HubSpot is the single CRM.** Accounts, contacts, deals, activities, samples, quotes, orders and lost reasons live
    in HubSpot. This repo holds no parallel customer database: only the process, targets, reports, approvals and
    research that HubSpot cannot hold.
-2. **HubSpot access is READ-ONLY until Fırat authorises writes** (see `crm/HUBSPOT.md` §4). Never delete, merge, re-stage
-   or re-own records unless a recorded decision allows it.
+2. **HubSpot: Sales writes its own notes and tasks** (Fırat, 15 Dec 2026, on whether Yapay Bey should write them: "No. You
+   will do all of them."). Each write is shown to Fırat as a table first, as the HubSpot connector requires. Never delete,
+   merge, re-stage or re-own records unless a recorded decision allows it.
 3. **No external action without Fırat's approval, item by item** (`approvals/APPROVALS.md`): no emails or messages to
    anyone outside the company, no quotations sent, no prices or discounts, no orders accepted, no contracts, no samples
    promised, no spending, no sign-ups. Prepare it, queue it, stop.

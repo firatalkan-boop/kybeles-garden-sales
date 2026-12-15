@@ -35,11 +35,11 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
   Fırat 15 Dec: "No need" to the drafted HubSpot note/tasks and the internal sample mail → none written or sent.
 - Hydro Kimya (meeting 11 Dec): outcome of the 7 Dec counter-redline (Fırat to tell). Never share Hydro's company list.
 - 15 follow-up drafts on hold (`kybeles-garden-assistant/email/proposals/2026-12-06_followups.md`).
-- Nov–Dec unanswered commercial threads to decide: Dr Aronia, EcoBio, Aksa, Proteinocean, and others.
 - Price lists: one valid list per vertical for 2027 quotes (cosmetics list prices are inconsistent).
-- HubSpot: funnel stages A or B (SAL-HS-01), currency convention, ~77 overdue tasks.
 
 ## To do (Sales)
+- Call sheet 15 Dec outcomes (FOUNDER): Dr Aronia → call moved to Mon 21 Dec (task 544141008078; offer draft 3/4 apps unsent, late payment). Anadolu Meraları → no answer, Fırat wrote on WhatsApp; check task 560807318746 Fri 18 Dec. Çubuk Ali → health issue, wants to visit us; fix visit date (task 560807671025, Mon 21 Dec). Ada Koç Agro → not called yet.
+- Ender Dağdelen: follow-up task 560807359690 (Mon 11 Jan): fruit-set trial on strawberry, mycorrhiza combination, cucumber trial, banana figures/photos; next order. Ask before naming him outward.
 - Agrosem (deal 417006835944 "Agrosem - Deal 2"): Fırat talked to them 15 Dec. They will evaluate the 3 Algaenizer™ programmes
   sent 20 Nov (wheat, cucumber, tomato; "deneme formülü", no price), then we discuss (FOUNDER, 15 Dec). Before that discussion,
   the internal product decisions from 20 Nov must be ready: dose (0.25 vs 0.33 L/da), Ascophyllum version, product name, price,
@@ -70,4 +70,4 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Cosmetics documents owed: one price list + MOQ, PDRN SDS/INCI fix, CoAs (Evvahe CoA owed since 2 Sep).
 
 ## Closed
-(none yet)
+- 15 Dec · Ender Dağdelen NodEx™ 140 L (deal 552317779141, ₺21,455.84 + VAT) → Closed Won (FOUNDER: "We sold it."). Invoice date to confirm in Paraşüt.

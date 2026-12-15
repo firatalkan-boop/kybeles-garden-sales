@@ -39,6 +39,10 @@ House rules (adopted from the assistant's standing rules; details in `docs/BENCH
 - After every sent outreach: a **Turkish note on the HubSpot deal plus a follow-up task** (owner Fırat; the task date is a
   plain reminder). Until SAL-HS-01 the assistant's routines write these; Sales only lists them.
 - Never set deadlines for people or teams unless Fırat gave them.
+- Samples only when the customer asks and is convinced; never offered in first outreach (Yapay Bey, 14 Dec 2026).
+- Every agri proposal gets a HubSpot deal (created or reopened) with the proposal total as Amount. While Sales is read-only, the assistant writes it.
+- Prices: Next Algae™ price list (May 2026) for 2027 agri quotes. No agreed Algaenium™ price list exists; confirm with Fırat before any cosmetics price.
+- Never mention the Hydro Kimya negotiation in outward texts. Don't write passive "waiting for your go" lines: ask Fırat direct yes/no questions.
 
 Managers may draft emails, proposals and quotation texts **for review only**. Every draft goes into
 `approvals/queue.csv` before anything is sent. Drafts never contain invented prices, volumes, claims or trial results;

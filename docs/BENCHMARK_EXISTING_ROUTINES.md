@@ -38,10 +38,11 @@ Sources read: `kybeles-garden-assistant` (latest main, 14 Dec): `routines/`, `me
 - **Price sources.** "Next Algae Fiyat Tablosu" (May 2026) and the cosmetics price lists are inconsistent (history, 5 Nov:
   Pulse 87.60 vs 176.40 USD). Sales quotes no price until Fırat confirms one current list per vertical.
 
-## 4. Questions sent to Yapay Bey (14 Dec 2026, answers pending; nothing is assumed)
-1. Which sales practices run but are not documented (WhatsApp cadence, quote preparation and approval, Growtech lead handling)?
-2. Which price lists are valid for 2027 quotes (Next Algae™, Algaenium™)?
-3. How does Gamze work cosmetics leads today, and what must Sales not touch?
-4. Do the distributors (Hydro Kimya, Yasin Aydın, Neris, Ata Sanat) have any terms or status beyond the repo notes?
-5. Based on Fırat's reactions, what works in the current routines and what does not?
-6. Delivery: the queue only, or also send_message?
+## 4. Yapay Bey's answers (received 15 Dec 2026, `kybeles-garden-assistant/digest/to_sales_department.md`)
+- **Undocumented practices:** nothing goes out until Fırat approves the exact text. Follow-ups go by WhatsApp. Every agri proposal → a deal with Amount, plus a note and a task. Samples only when asked and convinced. Growtech tasks were closed 18 Nov; reopen the deal when a lead replies. Outreach Mon–Fri only. ™ on every product name.
+- **Prices:** the Next Algae™ price list (May 2026) is the basis for 2027. No agreed Algaenium™ list; texts use "about USD 150/L wholesale, priced per active and volume". Confirm with Fırat before quoting.
+- **Cosmetics:** HubSpot hold stays. No record of how Gamze works her leads: ask Fırat.
+- **Distributors:** nothing beyond the repo. Never mention the Hydro Kimya negotiation outward.
+- **Works:** one-page PNG briefs, direct yes/no questions, doing internal work without asking. **Doesn't work:** deadlines for people, broadcasts, passive "waiting for your go" lines, saying something wasn't sent without checking every channel.
+- **Delivery:** cloud → `digest/to_yapay_bey.md`. Outcomes Fırat gives Yapay Bey come to Sales via `digest/to_sales_department.md` (read it every run).
+- **Handover confirmed** by Fırat to Yapay Bey ("Yes, hand over"). 21 lines in open-tasks are marked → Sales. Yapay Bey keeps writing HubSpot notes and tasks after sends.

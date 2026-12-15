@@ -20,7 +20,8 @@ Names of the people are in the HubSpot records.
 - **Goal:** understand his model: how many growers he advises, the area in decares, the crops, and whether he resells raw materials or makes his own blends. Find out which product fits his vineyards first.
 - **Two routes to offer:** (1) Next Algae™ as a raw material for his own portfolio. No product licence is needed; wording: "Ürünlerimiz organik üretim lisanslı tesislerde üretilmektedir." (2) Algaenizer™ programmes for his growers. Algaenizer™ is a new service, open to a limited number of partners.
 - **Prices:** only from a list Fırat confirms (Next Algae Fiyat Tablosu, May 2026). Don't name a discount.
-- **Next step to propose:** a vineyard trial with samples (sample rule above), with a result date.
+- **Next step to propose:** a vineyard trial with a result date. Samples only if he asks for them and is convinced; we don't offer them first (house rule, Yapay Bey 14 Dec).
+- **Prices:** the Next Algae™ price list (May 2026, USD/L by volume band) is the basis for 2027 quotes (Yapay Bey 14 Dec). Any proposal becomes a HubSpot deal with the proposal total as Amount.
 
 ## 16:00 · Turon Kimyo Trading (Tashkent) — deal 552317856970
 - **Who** (VERIFIED, HubSpot): agri-input distributor in UZ/KZ/TJ/KG (crop protection, fertiliser/biostimulants, seed, digital farming). Plans investments in Uzbekistan, including greenhouses. Received the tomato programme C-500634 (10 ha), the TDS, the field-results one-pager and the video.

@@ -49,10 +49,13 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
   Not verified (no website found, Gmail address). Qualifying reply sent 15 Dec (no documents, no prices; Fırat's OK). Check for a reply
   at HubSpot task 560806171896 (Mon 22 Dec). If they qualify: TDS + online meeting; prices only on Fırat's OK.
 - İGSAŞ (deal 418548529348): draft the reply (FR vs MY, 1 kg sample, CoA/TDS/MSDS, field data). Draft goes to Fırat first.
-- Anadolu Naturel: follow up (programme sent by WhatsApp 12 Dec). WhatsApp draft goes to Fırat first.
+- Anadolu Naturel: Fırat told them on WhatsApp (15 Dec) he will call Wed 16 Dec (HubSpot task 561007674562).
 - Qfarmii (deal 499544983742): v8 programmes sent 14 Dec. Check for a reply at the 21 Dec reminder.
 - Kiosk follow-ups sent 14 Dec (2 contacts): check at the 21 Dec reminder.
-- Wed 16 Dec follow-ups: Agrigo, Biosas, Çalışkan, ENFAŞ, plus two individual growers.
+- Wed 16 Dec follow-ups: Biosas, Çalışkan, ENFAŞ, plus two individual growers.
+- Agrigo: asked the price of a monthly/yearly Algaenizer™ report service (WhatsApp 15 Dec). Needs Fırat's price decision (task 558259294395).
+- Durmuş Bülüç (Growtech dealer lead): Google Meet Wed 16 Dec 09:30–10:30, accepted. One-pager on the morning.
+- Ercan Tavukçu (Malaysia palm): asked to talk mid-January; task 15 Jan.
 - HubSpot check tasks 14–15 Dec (kiosk-report calls, Farm Agro Group, NFC/Nabat, Sedef, ADM, TSG (sanctions check first), Agrology, Premium Trade, Yücel Eko, Hektaş, Rekor Gübre, BioAnatolia, Hobiplaza, Eco Urozhai, GÜİD): review each one and propose the next step.
 - Waiting on them: Cantek · Vital Tarım (follow closely) · Topraq · Makfert · Ag5 (call date) · REACH24H · Çalışkan · Agropusula · Saudi lead Nihayat Al-Hulul.
 - Duplicate Mastergrow company records in HubSpot (merging duplicate companies is allowed): propose the merge.

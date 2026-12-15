@@ -1,6 +1,6 @@
 ---
 name: sales-daily
-when: weekdays 08:45 TR (proposed; not scheduled until SAL-LIVE-01 is approved)
+when: weekdays 08:45 TR, local scheduled task `sales-daily-run` (since 15 Dec 2026; cloud trigger disabled)
 roles: Agriculture Manager → Food Manager → Cosmetics Manager → Sales Director (one run, roles labelled)
 ---
 

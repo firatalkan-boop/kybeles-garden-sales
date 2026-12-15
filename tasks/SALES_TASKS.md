@@ -1,4 +1,4 @@
-# Sales tasks — single list (owner: AI Sales Department)
+﻿# Sales tasks — single list (owner: AI Sales Department)
 
 Fırat, 14 Dec 2026: "You will do all from now on. All the sales tasks are your responsibility."
 Taken over on 14 Dec 2026 from the assistant's `tasks/open-tasks.md` (sales items only). People's names stay in HubSpot.
@@ -16,7 +16,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 | 5 Jan 2027 | Eti Gıda (oat lead, 50,000 da) | HubSpot call task | No price or terms needed for now (Fırat, 14 Dec) | |
 
 ## Waiting on Fırat (his call or decision)
-- Avagro Nutrition (met 15 Dec 16:00 on the Turon Kimyo deal 552317856970, now Discovery): licensing started, wants samples, 2 L/ton as active ingredient in their formulation, Uzbekistan. Report C-686704 (maize 10 ha, $3,566.60 EXW; TR + EN PDFs in agriform-ai private). Email with TDS (TR+EN) + report drafted; ON HOLD (Fırat 15 Dec: "Wait for the updates."). Open: same group as AVAGRO Antalya (company 46726677724 / 17119180999)?
+- Avagro Nutrition (met 15 Dec 16:00 on the Turon Kimyo deal 552317856970, now Discovery): licensing started, wants samples, 2 L/ton as active ingredient in their formulation, Uzbekistan. Report C-686704 (maize 10 ha, $3,566.60 EXW; TR + EN PDFs in agriform-ai private). Email with TDS (TR+EN) + report drafted; ON HOLD (Fırat 15 Dec: "Wait for the updates."). Not the same group as AVAGRO Antalya (Fırat 15 Dec); HubSpot company Avagro Nutrition 480623387864 (Uzbekistan) created, deal renamed.
 - ProvenAgro (deal 552293986539, Discovery): sampling email sent 15 Dec; reply check Fri 18 Dec (task 561000189168). Kalkan report S-637906 not sent (Fırat: "We will follow Proven."). Open: own-brand licensing terms, apple (Burdur/Şavdır/Söğüt).
 - Şekerbank demo + Panko (handed over by Yapay Bey 15 Dec; Fırat: "send to sales team"). Met 10 Nov; interest: Algaenizer™ in their farmer-loan system (FOUNDER figures: 350k farmers, 80–90k active); they want an Algaenizer™ demo first and an intro to the Panko cooperative. Brochure 11 Nov, reminder 14 Dec 09:00, waiting for reply. On reply: demo date with Fırat (afternoon slots) + set-up with the Algaenizer session; Panko meeting. Outward text only on Fırat's OK.
 - 38 strategic companies (partners / possible acquirers; handed over by Yapay Bey 15 Dec; Fırat: "all sales. Send them."). Source: `kybeles-garden-assistant/research/investors/2026-12-06_old-list-companies_screen.md`. Agri 11 (Gübretaş, Hektaş already in pipeline), cosmetics 15 (HubSpot hold applies), fermentation/food 10 (Anadolu Etap closed), channel/packaging 2. Next: HubSpot history check per company, then an approach plan with Fırat (priority order, channel). Nothing sent.

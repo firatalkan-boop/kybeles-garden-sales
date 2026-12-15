@@ -9,8 +9,6 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 | Date | Company | HubSpot deal | Prep / goal | After the meeting |
 |---|---|---|---|---|
 | Thu 17 Dec 11:00 (moved from Tue 15 Dec 13:00; customer not yet accepted) | Çancı Fidancılık (blueberry nursery) | 552317856973 | `reports/daily/2026-12-15_meeting-prep.md` | Note + task; corrections → Algaenizer team; sample (promised at Growtech) |
-| Tue 15 Dec 14:30 | ProvenAgro (agri consultant + raw-material seller) | 552293986539 | same file | Note + task; sample/quote only on Fırat's OK |
-| Tue 15 Dec 16:00 | Turon Kimyo Trading (distributor in Uzbekistan) | 552317856970 | same file | Note + task; distributor terms only on Fırat's OK |
 | Thu 17 Dec 15:00 | QUEEN Bioproduction (Denmark; beneficial insects) — AGRI, WhatsApp call; a QUEEN colleague joins | — | Combining QUEEN's beneficials with Next Algae™ in one biological programme for greenhouse and ornamental growers. TDS + prices sent 14 Dec | Note + task |
 | Thu 17 Dec 17:00 | Individual agri contact (name in calendar) | — | Next Algae™ (AlgaTrio™, ReGreen™, NodEx™) + Algaenizer™ cooperation (calendar) | Note + task |
 | 5 Jan 2027 | Eti Gıda (oat lead, 50,000 da) | HubSpot call task | No price or terms needed for now (Fırat, 14 Dec) | |

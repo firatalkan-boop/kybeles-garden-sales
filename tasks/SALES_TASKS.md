@@ -28,6 +28,11 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - HubSpot: funnel stages A or B (SAL-HS-01), currency convention, ~77 overdue tasks.
 
 ## To do (Sales)
+- Agrosem (deal 417006835944 "Agrosem - Deal 2"): Fırat talked to them 15 Dec. They will evaluate the 3 Algaenizer™ programmes
+  sent 20 Nov (wheat, cucumber, tomato; "deneme formülü", no price), then we discuss (FOUNDER, 15 Dec). Before that discussion,
+  the internal product decisions from 20 Nov must be ready: dose (0.25 vs 0.33 L/da), Ascophyllum version, product name, price,
+  packaging. Data issue: the deal's close date is 31 Dec 2025 (passed) and its amount (462,780, currency not checked) dates from
+  the Dec 2025 chlorella quote. Fırat to say if these should change. HubSpot note + reminder task requested from Yapay Bey.
 - İGSAŞ (deal 418548529348): draft the reply (FR vs MY, 1 kg sample, CoA/TDS/MSDS, field data). Draft goes to Fırat first.
 - Anadolu Naturel: follow up (programme sent by WhatsApp 12 Dec). WhatsApp draft goes to Fırat first.
 - Qfarmii (deal 499544983742): v8 programmes sent 14 Dec. Check for a reply at the 21 Dec reminder.

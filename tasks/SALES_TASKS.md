@@ -53,7 +53,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Qfarmii (deal 499544983742): v8 programmes sent 14 Dec. Check for a reply at the 21 Dec reminder.
 - Kiosk follow-ups sent 14 Dec (2 contacts): check at the 21 Dec reminder.
 - Wed 16 Dec follow-ups: Biosas, Çalışkan, ENFAŞ, plus two individual growers.
-- Agrigo: asked the price of a monthly/yearly Algaenizer™ report service (WhatsApp 15 Dec). Needs Fırat's price decision (task 558259294395).
+- Agrigo: Algaenizer™ partner offer SENT by email 15 Dec (2027 pilot partner price: set-up 2,250/4,000 USD, Başlangıç 220/mo, Profesyonel 800/mo with 2 h agronomist, yearly 12-for-11, free trial with 2 of their products). Reply check Fri 18 Dec (task 558259294395). If yes: Algaenizer team builds a partner edition (2–3 days); contract via As Biyoteknoloji; data room "no Algaenizer revenue yet / H2 2027" lines need Fırat's update.
 - Durmuş Bülüç (Growtech dealer lead): Google Meet Wed 16 Dec 09:30–10:30, accepted. One-pager on the morning.
 - Ercan Tavukçu (Malaysia palm): asked to talk mid-January; task 15 Jan.
 - HubSpot check tasks 14–15 Dec (kiosk-report calls, Farm Agro Group, NFC/Nabat, Sedef, ADM, TSG (sanctions check first), Agrology, Premium Trade, Yücel Eko, Hektaş, Rekor Gübre, BioAnatolia, Hobiplaza, Eco Urozhai, GÜİD): review each one and propose the next step.

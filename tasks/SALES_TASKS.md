@@ -33,6 +33,8 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
   Edremit, wheat 15 da Ereğli/Konya), only the farmer wizard, no errors, no sample/quote request. Known weak spots in these report
   types (don't raise unprompted): wheat+seaweed break-even ₺0, olive post-harvest timing, wheat pack sizes. Guest page closed 15 Dec.
   Fırat 15 Dec: "No need" to the drafted HubSpot note/tasks and the internal sample mail → none written or sent.
+  16 Dec: Algaenizer™ corporate tier (90%+ margin, Fırat) → offer one-pager `reports/daily/2026-12-16_gubretas-algaenizer-offer_onepager.*`
+  and Turkish email draft shown to Fırat for evaluation. Nothing sent.
 - Hydro Kimya (meeting 11 Dec): outcome of the 7 Dec counter-redline (Fırat to tell). Never share Hydro's company list.
 - 15 follow-up drafts on hold (`kybeles-garden-assistant/email/proposals/2026-12-06_followups.md`).
 - Price lists: one valid list per vertical for 2027 quotes (cosmetics list prices are inconsistent).

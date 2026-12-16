@@ -25,7 +25,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Chickpea grower, Sivas (deal 496511726816, task 549357335787): Fırat calls first. Then a HubSpot note and a task update. Offer only if he wants one (Nov prices, recheck).
 - Growtech big leads: Fırat calls each one himself (potato 1,000 da, orange 1,000 da, maize 500 da, apple 470 da, strawberry 50 feddan, Egypt). After each call: note + task. Fair-meeting notes from Mehmet Can / Polen are still open.
 - Growtech: discuss ALL leads with Fırat (`kybeles-garden-assistant/email/proposals/2026-12-12_growtech-full-check.md`). No reminder messages.
-- Anadolu Etap: pilot plan; HubSpot deal yes/no (Fırat). Slots held: Wed 16 Dec 14:30 / Thu 17 Dec 15:45.
+- Anadolu Etap: pilot plan; HubSpot deal yes/no (Fırat). No reply to the 14 Dec slots; 16 Dec asked again (Fırat's OK) for Tue 22 Dec 15:30 or Wed 23 Dec 15:00. Reply check Fri 18 Dec (task 558994481376). This week's held slots are free.
 - Gübretaş (deal 100095855813): OUTCOME (FOUNDER, 15 Dec): at the 11 Dec meeting and again today, Halil Özsüer asked for new samples
   of all three products (NodEx™, AlgaTrio™, ReGreen™). Algaenizer™ was demonstrated; he liked it and asked for access again on 15 Dec.
   Gübretaş will evaluate a collaboration on Algaenizer™. Usage data (Algaenizer session, 15 Dec): 11 Dec = team-edition demo
@@ -38,6 +38,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Price lists: one valid list per vertical for 2027 quotes (cosmetics list prices are inconsistent).
 
 ## To do (Sales)
+- Balsu (deal 461661163769): updated 2025–26 report received 16 Dec (yield +3.50 pts, FFA −3.20; peroxide and rot slightly worse; soil microbes +2.8% not attributable). Proposed: HubSpot note + task, thank-you reply asking for a January call on a 2026–27 trial with same-day control; case study only with Balsu's written permission. Waiting for Fırat's OK.
 - Call sheet 15 Dec outcomes (FOUNDER): Dr Aronia → call moved to Mon 21 Dec (task 544141008078; offer draft 3/4 apps unsent, late payment). Anadolu Meraları → no answer, Fırat wrote on WhatsApp; check task 560807318746 Fri 18 Dec. Çubuk Ali → health issue, wants to visit us; fix visit date (task 560807671025, Mon 21 Dec). Ada Koç Agro → not called yet.
 - Ender Dağdelen: follow-up task 560807359690 (Mon 11 Jan): fruit-set trial on strawberry, mycorrhiza combination, cucumber trial, banana figures/photos; next order. Ask before naming him outward.
 - Agrosem (deal 417006835944 "Agrosem - Deal 2"): Fırat talked to them 15 Dec. They will evaluate the 3 Algaenizer™ programmes

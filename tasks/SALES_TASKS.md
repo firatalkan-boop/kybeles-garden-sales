@@ -45,7 +45,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
   the internal product decisions from 20 Nov must be ready: dose (0.25 vs 0.33 L/da), Ascophyllum version, product name, price,
   packaging. Data issue: the deal's close date is 31 Dec 2025 (passed) and its amount (462,780, currency not checked) dates from
   the Dec 2025 chlorella quote. Fırat to say if these should change. HubSpot note 560804963573 + reminder task 560804963575 (29 Dec) added by Sales 15 Dec.
-- Belgium Fert (India; HubSpot company 480814315722): inbound web form 14 Dec (import/distribution, private label, partnership).
+- Belgium Fert (India; HubSpot company 480814315722): replied 15 Dec with profile (importer, Maharashtra/MP, banana-grapes-chilli; state biostimulant licence) and asks for TDS, composition, trials, CIF Nhava Sheva offer, MOQ, private label. 16 Dec SENT on Fırat's OK: 3 EN TDS + Algaenizer™ SAMPLE banana programme (no prices), licensing mentioned without prices, call proposed Tue 22 Dec 11:30 TR or Mon 21 Dec 14:30 TR. Reply check Fri 18 Dec (task 561500676306). Before the call Fırat decides: CIF price approach, Algaenizer™ licence terms. No HubSpot deal yet.
   Not verified (no website found, Gmail address). Qualifying reply sent 15 Dec (no documents, no prices; Fırat's OK). Check for a reply
   at HubSpot task 560806171896 (Mon 22 Dec). If they qualify: TDS + online meeting; prices only on Fırat's OK.
 - İGSAŞ (deal 418548529348): draft the reply (FR vs MY, 1 kg sample, CoA/TDS/MSDS, field data). Draft goes to Fırat first.

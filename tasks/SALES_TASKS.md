@@ -38,7 +38,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Price lists: one valid list per vertical for 2027 quotes (cosmetics list prices are inconsistent).
 
 ## To do (Sales)
-- Balsu (deal 461661163769): updated 2025–26 report received 16 Dec (yield +3.50 pts, FFA −3.20; peroxide and rot slightly worse; soil microbes +2.8% not attributable). Proposed: HubSpot note + task, thank-you reply asking for a January call on a 2026–27 trial with same-day control; case study only with Balsu's written permission. Waiting for Fırat's OK.
+- Balsu (deal 461661163769): updated 2025–26 report received 16 Dec (yield +3.50 pts, FFA −3.20; peroxide and rot slightly worse; soil microbes +2.8% not attributable). 16 Dec SENT on Fırat's OK: thanks + 2026–27 offer (Next Algae™ supply, same-day-control trial on a larger area, Algaenizer™ for their hazelnut farmer community) + call next week, day/time left to Balsu. Reply check Mon 21 Dec (task 561499982058). Case study only with Balsu's written permission.
 - Call sheet 15 Dec outcomes (FOUNDER): Dr Aronia → call moved to Mon 21 Dec (task 544141008078; offer draft 3/4 apps unsent, late payment). Anadolu Meraları → no answer, Fırat wrote on WhatsApp; check task 560807318746 Fri 18 Dec. Çubuk Ali → health issue, wants to visit us; fix visit date (task 560807671025, Mon 21 Dec). Ada Koç Agro → not called yet.
 - Ender Dağdelen: follow-up task 560807359690 (Mon 11 Jan): fruit-set trial on strawberry, mycorrhiza combination, cucumber trial, banana figures/photos; next order. Ask before naming him outward.
 - Agrosem (deal 417006835944 "Agrosem - Deal 2"): Fırat talked to them 15 Dec. They will evaluate the 3 Algaenizer™ programmes

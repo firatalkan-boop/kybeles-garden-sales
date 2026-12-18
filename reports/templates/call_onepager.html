@@ -1,0 +1,29 @@
+<!doctype html>
+<!-- SALES ONE-PAGER TEMPLATE v4 (Fırat, 18 Dec 2026: "use Yapay Bey's daily routines one-pager design. It is a good fit for me.").
+     Copied from ai-personal-assistant/tools/onepager_template.html. Keep the <style> block EXACTLY; replace only the body text.
+     Call one-pager: h1 "Company call: D Mon YYYY" · .sub (context + bold headline = goal) · h2 Where we stand (dated table) · h2 Questions to ask (ol, bold lead, italic Listen for) · h2 Our story (one p) · red Watch/Avoid line · .box After the call.
+     Render: powershell -ExecutionPolicy Bypass -File tools/onepager_png.ps1 -Html <full path>.html (820 px). -->
+<html lang="en"><head><meta charset="utf-8"><title>TITLE</title>
+<style>
+@page { size:A4; margin:12mm; }
+body { font:9.6pt/1.38 "Segoe UI", Calibri, "Noto Sans", "DejaVu Sans", Arial, sans-serif; color:#1d2b2a; margin:0; padding:6px 8px; background:#fff; }
+h1 { font-size:14pt; color:#1f7f78; margin:0 0 2px; }
+h2 { font-size:10.5pt; color:#1f7f78; margin:10px 0 3px; }
+.sub { color:#5b6b69; font-size:8.6pt; margin-bottom:8px; border-bottom:2px solid #1f7f78; padding-bottom:5px; }
+ol, ul { margin:0; padding-left:18px; } li { margin:0 0 5px; }
+b.a { color:#b4433a; }
+a { color:#1f7f78; }
+table { border-collapse:collapse; width:100%; font-size:8.8pt; margin:4px 0 6px; }
+th, td { border-bottom:1px solid #d6e3e1; padding:3px 5px; text-align:left; vertical-align:top; }
+th { color:#1f7f78; }
+.box { background:#e6f2f1; border-left:4px solid #1f7f78; padding:5px 9px; margin-top:8px; }
+</style></head><body>
+<h1>Routine name: D Mon YYYY</h1>
+<div class="sub">For Kybele's Garden · window … · <b>one-line headline</b></div>
+<ol>
+<li><b>Lead item:</b> what happened (<a href="#">source</a>). <i>Action: …</i></li>
+<li><b>Second item:</b> … <i>Action: …</i></li>
+</ol>
+<p><b class="a">Deadlines:</b> … · …</p>
+<div class="box"><b>What needs you today:</b> … (or "Nothing else needs your attention.")</div>
+</body></html>

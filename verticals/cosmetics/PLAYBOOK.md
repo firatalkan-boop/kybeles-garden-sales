@@ -12,6 +12,16 @@ Algaenium™ Azure (fermented Spirulina, antioxidant support at low use levels) 
 well-ageing concepts) · Biome (microbiome & barrier concepts) · PDRN. Public website wording only; INCI, use levels, TDS
 and safety documents on request (approved documents only).
 
+**Algaenium™ Pulse INCI name (VERIFIED: PCPC INC committee letter, 18 Dec 2026, application 2026-16367, Mono ID 42228;
+relayed by Yapay Bey 20 Dec 2026 from the R&D "INCI Başvurusu" e-mail):**
+`Saccharomyces/Xylinum/Camellia Sinensis Leaf Extract/Chlorella Vulgaris Ferment Extract Filtrate`.
+Trade name Algaenium Pulse; submitted and manufactured by As Biyoteknoloji; to be published in wINCI / INCIpedia.
+Kombucha-cultured (yeast + acetic acid bacteria) two-stage fermentation of Chlorella vulgaris with tea infusion and sucrose;
+centrifuged, filtered, pasteurised; water only, no carrier, diluent or preservative added.
+Use: may be quoted in cosmetics leads and offers (makes Pulse listable on labels and findable in formulator databases).
+Never write "approved", "certified" or "registered": an INCI name is not a safety approval or regulatory clearance (PCPC).
+Check exact spelling and any TDS update with Mehmet Can before first outward use. Cosmetics CRM hold rules unchanged.
+
 ## Standard sequence
 qualified account → Gamze's intro → technical/formulation call → lab sample → customer lab evaluation (1–2 months) →
 founder-approved offer → decision (3–6 months) → first order → reorder planning with the customer's production calendar.

@@ -135,6 +135,7 @@ Kept daily: every sales run reads, updates and closes items here. A closed item 
 - Cosmetics documents owed: one price list + MOQ, PDRN SDS/INCI fix, CoAs (Evvahe CoA owed since 2 Sep).
 
 ## Closed
+- 21 Dec · Duplicate HubSpot tasks closed on Fırat OK: Belgium Fert reply check 560806171896 (kept 561500676306) and Çancı Fidancılık 562044552409 (kept 562225244391).
 - 17 Dec · Mastergrow duplicate companies merged (Fırat: "You can merge it."): 416951828728 merged into 15102661357 via HubSpot UI; HubSpot gave the merged record a new ID 481806300408 (legal name, 1 contact, 1 deal kept). Verified by search: one Mastergrow company left.
 - 17 Dec · Şekerbank (+ Panko intro): closed for now (Fırat: "pass Şekerbank. Close for now. If they reply, we would open the deal."). Met 10 Nov; brochure 11 Nov; follow-ups 23 Nov + 14 Dec, no reply since 10 Nov (Gmail checked 17 Dec). No HubSpot deal; open one only if they reply.
 - 15 Dec · Ender Dağdelen NodEx™ 140 L (deal 552317779141, ₺21,455.84 + VAT) → Closed Won (FOUNDER: "We sold it."). Invoice date to confirm in Paraşüt.

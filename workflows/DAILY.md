@@ -14,6 +14,9 @@ Read `CLAUDE.md`, then `docs/DECISIONS.md`, then the role files. `git pull` firs
    (deal notes + reminder tasks from `hubspot-email-deal-notes`, 17:00) the sales items in `tasks/open-tasks.md`, and new
    blocks in `kybeles-garden-assistant/digest/to_sales_department.md` (sales outcomes forwarded by Yapay Bey).
    Do not re-note the same threads or re-propose actions already listed there; refer to them.
+1c. **WhatsApp screening** (Fırat, 22 Dec 2026: "You should make it a routine. Screening the conversations."): every weekday at the morning start of the
+   AI Sales Department session, on this computer (WhatsApp Web in Chrome; no automatic schedule yet). Read-only: new replies, unanswered messages, our messages silent for 3+ days, draft
+   replies and proposed HubSpot writes for Fırat. Unread chats are not opened (read receipts). No personal data in repo files.
 2. **KPIs** — `python3 tools/kpi.py --snapshot data/snapshots/YYYY-MM-DD.json --json data/snapshots/YYYY-MM-DD_kpi.json`.
 3. **Per vertical** (role: each manager, in turn):
    - Overdue follow-ups (tasks past due, next action past date, close date passed) — oldest first.

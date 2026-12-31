@@ -1,30 +1,30 @@
 invoice_date,invoice_ref,customer,vertical,amount,currency,amount_usd,fx_source,product
-2026-01-20,KY02026000000002,person customer (deal 440881514714),agriculture,5233.33,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-01-20,KG02026000000001,YMN Agro,agriculture,5117.40,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-02-28,KG02026000000004,person customer (company 249342429411),agriculture,7392.00,TRY,,UNKNOWN - needs accounting rate,Sıvı Biyoponik Yosun
-2026-03-09,KG02026000000005,person customer (deal 473541931224),agriculture,1333.33,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-03-24,KY02026000000006,person customer (deal 491387763921),agriculture,1333.33,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-03-24,KY02026000000007,person customer (deal 495224964303),agriculture,1333.33,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-03-30,KY02026000000008,Avcı Fidancılık,agriculture,1333.33,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-03-31,KY12026000000003,person customer (deal 496511726816),agriculture,9876.92,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-04-17,KG02026000000006,Evvahe Doğal Kozmetik,cosmetics,7810.42,TRY,,UNKNOWN - needs accounting rate,Algaenium
-2026-04-21,KY12026000000004,person customer (deal 499552941266),agriculture,291.67,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-05-20,KY02026000000013,Cennet Koyu Turizm,agriculture,52316.76,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-06-30,KG62026000000001,person customer (company 249342429411),agriculture,6000.00,TRY,,UNKNOWN - needs accounting rate,Sıvı Biyoponik Yosun
-2026-07-17,KG02026000000010,Aronist (Dr Aronia),agriculture,57536.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-07-17,KG02026000000011,person customer (deal 509471731917),cosmetics,24830.00,TRY,,UNKNOWN - needs accounting rate,Algaenium
-2026-08-27,KG02026000000012,Evvahe Doğal Kozmetik,cosmetics,25273.50,TRY,,UNKNOWN - needs accounting rate,Algaenium
-2026-08-31,KG02026000000013,person customer (company 249342429411),agriculture,7507.50,TRY,,UNKNOWN - needs accounting rate,ReGreen
-2026-09-02,KG02026000000014,FEV Havacılık,agriculture,7810.50,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-10-27,KG02026000000016,Kybele Wellbeing Academy,cosmetics,7289.26,TRY,,UNKNOWN - needs accounting rate,Algaenium
-2026-10-31,KG12026000000001,person customer (company 249342429411),agriculture,9275.00,TRY,,UNKNOWN - needs accounting rate,NodEx
-2026-11-02,KG02026000000017,FEV Havacılık,agriculture,2155.70,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-11-06,KY02026000000020,person customer (contact 848808493243),agriculture,4550.49,TRY,,UNKNOWN - needs accounting rate,NodEx
-2026-11-09,KY02026000000021,person customer (contact 848808493243),agriculture,11320.80,TRY,,UNKNOWN - needs accounting rate,NodEx
-2026-12-02,KY02026000000022,person customer (deal 500880461037),agriculture,3746.92,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
-2026-12-06,KY02026000000023,person customer (contact 848808493243),agriculture,21455.84,TRY,,UNKNOWN - needs accounting rate,NodEx
-2026-12-22,KG02026000000018,Buket Kimya,cosmetics,38287.20,TRY,,UNKNOWN - needs accounting rate,Algaenium Pulse + PD + PM
-2026-12-25,KY02026000000024,person customer (deal 552319301852),agriculture,1093.91,TRY,,UNKNOWN - needs accounting rate,NodEx
-2026-12-30,KG02026000000019,Anadolu Naturel Tarım,agriculture,158373.30,TRY,,UNKNOWN - needs accounting rate,NodEx
-2026-12-30,KG02026000000020,Ata Sanat Tarımsal Pazarlama,agriculture,2849187.00,TRY,,UNKNOWN - needs accounting rate,NodEx + ReGreen + AlgaTrio
-2026-12-30,KG02026000000021,person customer (company 249342429411),agriculture,1424593.50,TRY,,UNKNOWN - needs accounting rate,NodEx + ReGreen + AlgaTrio
+2026-01-20,KY02026000000002,person customer (deal 440881514714),agriculture,6280.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-01-20,KG02026000000001,YMN Agro,agriculture,6140.88,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-02-28,KG02026000000004,person customer (company 249342429411),agriculture,8870.40,TRY,,UNKNOWN - needs accounting rate,Sıvı Biyoponik Yosun
+2026-03-09,KG02026000000005,person customer (deal 473541931224),agriculture,1600.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-03-24,KY02026000000006,person customer (deal 491387763921),agriculture,1600.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-03-24,KY02026000000007,person customer (deal 495224964303),agriculture,1600.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-03-30,KY02026000000008,Avcı Fidancılık,agriculture,1600.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-03-31,KY12026000000003,person customer (deal 496511726816),agriculture,11852.30,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-04-17,KG02026000000006,Evvahe Doğal Kozmetik,cosmetics,9372.50,TRY,,UNKNOWN - needs accounting rate,Algaenium
+2026-04-21,KY12026000000004,person customer (deal 499552941266),agriculture,350.00,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-05-20,KY02026000000013,Cennet Koyu Turizm,agriculture,62780.11,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-06-30,KG62026000000001,person customer (company 249342429411),agriculture,7200.00,TRY,,UNKNOWN - needs accounting rate,Sıvı Biyoponik Yosun
+2026-07-17,KG02026000000010,Aronist (Dr Aronia),agriculture,69043.20,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-07-17,KG02026000000011,person customer (deal 509471731917),cosmetics,29796.00,TRY,,UNKNOWN - needs accounting rate,Algaenium
+2026-08-27,KG02026000000012,Evvahe Doğal Kozmetik,cosmetics,30328.20,TRY,,UNKNOWN - needs accounting rate,Algaenium
+2026-08-31,KG02026000000013,person customer (company 249342429411),agriculture,9009.00,TRY,,UNKNOWN - needs accounting rate,ReGreen
+2026-09-02,KG02026000000014,FEV Havacılık,agriculture,9372.60,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-10-27,KG02026000000016,Kybele Wellbeing Academy,cosmetics,8747.11,TRY,,UNKNOWN - needs accounting rate,Algaenium
+2026-10-31,KG12026000000001,person customer (company 249342429411),agriculture,11130.00,TRY,,UNKNOWN - needs accounting rate,NodEx
+2026-11-02,KG02026000000017,FEV Havacılık,agriculture,2586.84,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-11-06,KY02026000000020,person customer (contact 848808493243),agriculture,5460.59,TRY,,UNKNOWN - needs accounting rate,NodEx
+2026-11-09,KY02026000000021,person customer (contact 848808493243),agriculture,13584.96,TRY,,UNKNOWN - needs accounting rate,NodEx
+2026-12-02,KY02026000000022,person customer (deal 500880461037),agriculture,4496.30,TRY,,UNKNOWN - needs accounting rate,UNKNOWN
+2026-12-06,KY02026000000023,person customer (contact 848808493243),agriculture,25747.01,TRY,,UNKNOWN - needs accounting rate,NodEx
+2026-12-22,KG02026000000018,Buket Kimya,cosmetics,45944.64,TRY,,UNKNOWN - needs accounting rate,Algaenium Pulse + PD + PM
+2026-12-25,KY02026000000024,person customer (deal 552319301852),agriculture,1312.69,TRY,,UNKNOWN - needs accounting rate,NodEx
+2026-12-30,KG02026000000019,Anadolu Naturel Tarım,agriculture,190047.96,TRY,,UNKNOWN - needs accounting rate,NodEx
+2026-12-30,KG02026000000020,Ata Sanat Tarımsal Pazarlama,agriculture,3419024.40,TRY,,UNKNOWN - needs accounting rate,NodEx + ReGreen + AlgaTrio
+2026-12-30,KG02026000000021,person customer (company 249342429411),agriculture,1709512.20,TRY,,UNKNOWN - needs accounting rate,NodEx + ReGreen + AlgaTrio
